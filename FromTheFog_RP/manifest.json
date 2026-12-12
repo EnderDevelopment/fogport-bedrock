@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "From the Fog Bedrock Resources",
+    "description": "Visual resources for the From the Fog Bedrock watcher.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "uuid-placeholder",
+      "version": [1, 0, 0]
+    }
+  ]
+}
